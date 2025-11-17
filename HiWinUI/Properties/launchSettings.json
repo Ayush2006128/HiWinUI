@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "HiWinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "HiWinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
